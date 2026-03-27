@@ -1,0 +1,11 @@
+import{c}from"./index-DJURsr2Z.js";/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const g=[["path",{d:"m9 18 6-6-6-6",key:"mthhwq"}]],h=c("chevron-right",g);/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const m=[["path",{d:"M5 12h14",key:"1ays0h"}],["path",{d:"M12 5v14",key:"s699le"}]],l=c("plus",m),u=e=>{const t=JSON.parse(localStorage.getItem("categoryViews")||"{}");t[e]=(t[e]||0)+1,localStorage.setItem("categoryViews",JSON.stringify(t))},O=()=>{const e=JSON.parse(localStorage.getItem("categoryViews")||"{}");let t="Stocks",s=0;for(const[n,o]of Object.entries(e))o>s&&(s=o,t=n);return t},S=e=>{const t={Stocks:[{symbol:"RELIANCE",price:"2,985.40",change:"+1.54%",type:"Bluechip"},{symbol:"TCS",price:"4,120.15",change:"+1.43%",type:"IT Giant"},{symbol:"INFY",price:"1,620.45",change:"+1.38%",type:"Tech"}],IPOs:[{symbol:"TECH_IPO",price:"450.00",change:"Upcoming",type:"Tech"},{symbol:"FOOD_IPO",price:"120.00",change:"Live",type:"Consumer"},{symbol:"GREEN_IPO",price:"300.00",change:"Upcoming",type:"Energy"}],Bonds:[{symbol:"GOV_BOND_10Y",price:"7.15%",change:"-0.02%",type:"G-Sec"},{symbol:"CORP_BOND_AAA",price:"8.45%",change:"+0.05%",type:"Corporate"},{symbol:"GOLD_BOND_S6",price:"6,250",change:"+1.2%",type:"Sovereign"}],Commodities:[{symbol:"GOLD",price:"72,450",change:"+0.85%",type:"Metal"},{symbol:"SILVER",price:"84,120",change:"+1.15%",type:"Metal"},{symbol:"CRUDE_OIL",price:"6,850",change:"-0.45%",type:"Energy"}]};return t[e]||t.Stocks},a=()=>{const e=new Date;return new Date(e.toLocaleString("en-US",{timeZone:"Asia/Kolkata"}))},i=()=>{const e=a(),t=e.getDay(),s=e.getHours(),n=e.getMinutes(),o=s*60+n,r=t>=1&&t<=5,p=o>=555&&o<=930;return r&&p},I=()=>{const e=a();if(i())return"LIVE";const s=e.getHours(),n=e.getMinutes();return s*60+n<555?"PRE-MARKET":"CLOSED"},C=(e,t=.001)=>{if(!i())return e;const s=e*t*(Math.random()-.5)*2;return parseFloat((e+s).toFixed(2))};export{h as C,l as P,O as a,S as b,I as g,i,C as s,u as t};
